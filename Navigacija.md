@@ -7,4 +7,7 @@ Norėdami pasiekti siūlomas puslapio funkcijas [prisijunkite](https://github.co
 
 Visi siūlomi įrankiai gali būti surasti navigacijos juostoje puslapio viršuje.
 
+
+***
 [Grįžti į _wiki_ pradžią](https://github.com/mantaskle/pharmacology-project/wiki/)
+***
