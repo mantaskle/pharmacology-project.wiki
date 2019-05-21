@@ -7,3 +7,8 @@ Opioidiniai receptoriai yra pasiskirstę CNS ir periferiniuose audiniuose. Jų y
 Visi opiodiniai receptoriai veikia per G baltymą, kuris aktyvuoja fosfolipazę C arba slopina adenilatciklazę. Postsinapsinių receptorių aktyvinimas sukelia kalio kanalų atsidarymą ir membranos hiperpoliarizacija (dėlto slopinami postsinapsiniai potencialai), presinapsinių receptorių aktyvinimas sukelia įtampos valdomų kalcio kanalų užsidarymą ir dėl to slopinamas neuromediatorių (acetilcholino, noradrenalino, serotonino, glutamato, substancijos P) išsiskyrimas ir nervinio impulso perdavimas.
 
 SOURCE: https://lt.wikipedia.org/wiki/Morfinas
+
+
+***
+[Grįžti į _wiki_ pradžią](https://github.com/mantaskle/pharmacology-project/wiki/)
+***
