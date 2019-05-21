@@ -4,4 +4,6 @@ Suvedus teisingus prisijungimo duomenis būsite nukreiptį į pagrindinį puslap
 
 Jei įrankiai jums yra nepasiekiami, palaukite, kol jūsų paskyra bus patvirtinta.
 
+***
 [Grįžti į _wiki_ pradžią](https://github.com/mantaskle/pharmacology-project/wiki/)
+***
