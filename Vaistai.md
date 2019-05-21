@@ -1,6 +1,6 @@
 ### Šiuo metu puslapyje galima [dozuoti](https://github.com/mantaskle/pharmacology-project/wiki/Vaistų-dozavimas) šiuos vaistus:
 
-* Morphine	
+* [Morphine](https://github.com/mantaskle/pharmacology-project/wiki/Morphine)
 * Codeine	
 * Oxycodone	
 * Methadone	
