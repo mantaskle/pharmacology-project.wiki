@@ -8,3 +8,7 @@
 * Meperidine
 
 Daugiau informacijos apie kiekvieną vaistą, galima rasti puslapio įrankių skiltyje.
+
+***
+[Grįžti į _wiki_ pradžią](https://github.com/mantaskle/pharmacology-project/wiki/)
+***
