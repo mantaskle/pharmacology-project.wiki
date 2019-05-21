@@ -2,4 +2,6 @@ Apskaičiuoti [siūlomų vaistų](https://github.com/mantaskle/pharmacology-proj
 
 Suvedus reikiamą informaciją (amžių, svorį, skausmo lygį) ir pasirinkus norimą vaistą, paspaudus "Skaičiuoti" mygtuką, jums bus apskaičiuota reikiama vaisto dozė skausmui numalšinti.
 
+***
 [Grįžti į _wiki_ pradžią](https://github.com/mantaskle/pharmacology-project/wiki/)
+***
