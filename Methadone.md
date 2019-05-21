@@ -1,0 +1,4 @@
+### Bendra informacija
+Metadonas – opioidų grupei priklausantis vaistas. Kiti šiai grupei priklausantys vaistai – morfinas, fen-tanilis, tramadolis. Metadonas (0.1% metadono hi-drochlorido tirpalas) yra šalių sveikatos apsaugos ministerijų patvirtintas vaistas priklausomybės nuo opioidų gydymui. Jį reikia išgerti vieną kartą per dieną.  Metadono  skyrimo  tikslas –  normalizuoti Jūsų savijautą, nuslopinti potraukį heroinui ar ki-tiems gatvės opioidams (Estijoje – fentanilio grupės narkotikams), nutraukti gatvės opioidų vartojimą ir suteikti Jūsų gyvenimui stabilumo. Kiti Lietuvoje naudojami šios grupės vaistai priklausomybei nuo heroino gydyti – buprenorfino tabletės (Subutex®, Suboxone®). Jų skyrimas ir gydymo organizavimas labai panašus kaip ir metadono.
+
+SOURCE: https://www.rplc.lt/wp-content/uploads/2018/08/Metadonas_knygele.pdf
